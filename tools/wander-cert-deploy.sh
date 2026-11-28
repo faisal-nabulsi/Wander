@@ -30,9 +30,9 @@ setopt NULL_GLOB            # zsh: unmatched globs expand to nothing instead of 
 export DEVELOPER_DIR=${DEVELOPER_DIR:-/Applications/Xcode.app/Contents/Developer}
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
-CERT_DIR="${WANDER_CERT_DIR:-/Users/faisalnabulsi/Desktop/wander}"
-PROFILE="${WANDER_PROFILE:-$CERT_DIR/Development.mobileprovision}"
-OUT_IPA="${WANDER_OUT_IPA:-$CERT_DIR/Wander-signed.ipa}"
+CERT_DIR="${WANDER_CERT_DIR:-/Users/faisalnabulsi/Desktop/Projects/wander}"
+PROFILE="${WANDER_PROFILE:-/Users/faisalnabulsi/.config/wander-secrets/Development.mobileprovision}"
+OUT_IPA="${WANDER_OUT_IPA:-$CERT_DIR/builds/Wander-signed.ipa}"
 ARCHIVE="$REPO/build/Wander-cert.xcarchive"
 
 DO_BUILD=1; HEALTHKIT=1; INSTALL=1

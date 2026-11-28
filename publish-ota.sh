@@ -156,4 +156,4 @@ echo
 echo "== Payload uploaded + manifests written (build $BUILD). Ship it by pushing this repo: =="
 echo "   (Push now: until the new signed update.json is live, the OLD manifest's hash no longer matches"
 echo "    the re-uploaded IPA, so any update attempted in that gap is refused — safe, but push promptly.)"
-echo "  cd ~/Developer/wander-ios && git add update.json apps.json Wander.xcodeproj/project.pbxproj && git commit -m \"OTA build $BUILD: $NOTES\" && git push"
+echo "  cd ~/Desktop/Projects/wander/ios && git add update.json apps.json Wander.xcodeproj/project.pbxproj && git commit -m \"OTA build $BUILD: $NOTES\" && git push"

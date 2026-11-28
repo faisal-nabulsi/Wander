@@ -15,7 +15,7 @@ device, a cert, or a physical install.
 ## Run it
 
 ```sh
-cd /Users/faisalnabulsi/Developer/wander-ios
+cd /Users/faisalnabulsi/Desktop/Projects/wander/ios
 
 xcodebuild -project Wander.xcodeproj -scheme Wander \
   -configuration Debug -sdk iphonesimulator \
